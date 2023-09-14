@@ -12,8 +12,8 @@
     "test": "jest",
     "test:watch": "npm test -- --watch",
     "test:update": "npm test -- --u",
-    "start": "babel-node server.js",
-    "build": "NODE_ENV=production webpack --progress --config webpack.prod.config.js --bail",
+    "start": "node init && babel-node server.js",
+    "build": "node init && NODE_ENV=production webpack --progress --config webpack.prod.config.js --bail",
     "lint": "eslint frontend",
     "coverage": "jest --coverage"
   },

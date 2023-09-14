@@ -1,12 +1,10 @@
 *.pyc
 /backend/db.sqlite3
 .DS_Store
-.env
 **/settings/local.py
 /staticfiles/*
 /mediafiles/*
 __pycache__/
-/.vscode/
 
 # coverage result
 .coverage
@@ -49,3 +47,4 @@ tmp_email/
 .direnv
 .envrc
 .tool-versions
+config.bat
